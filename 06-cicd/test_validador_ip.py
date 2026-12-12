@@ -14,3 +14,4 @@ def test_ip_fuera_de_rango():
 def test_cadena_sin_formato_ip():
     """Prueba 3: Texto sin estructura de dirección IP."""
     assert es_ip_valida("no-es-una-ip") is False
+    
