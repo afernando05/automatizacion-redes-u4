@@ -8,4 +8,3 @@ def es_ip_valida(ip_str: str) -> bool:
         return True
     except ValueError:
         return False
-    
