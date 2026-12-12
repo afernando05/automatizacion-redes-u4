@@ -1,0 +1,14 @@
+[
+    {
+        "fecha_hora": "2026-12-11T20:39:51.484360",
+        "host": "RTR-SANDBOX (10.10.20.48)",
+        "estado_ssh": "Error SSH: NetmikoTimeoutException",
+        "estado_interfaces": "Error HTTP 401"
+    },
+    {
+        "fecha_hora": "2026-12-11T20:39:52.307206",
+        "host": "SW-SUC2 (10.0.12.260)",
+        "estado_ssh": "Error SSH: NetmikoTimeoutException",
+        "estado_interfaces": "Error API: ConnectionError"
+    }
+]

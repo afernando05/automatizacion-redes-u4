@@ -1,0 +1,3 @@
+nombre,ip,tipo,sucursal
+RTR-SANDBOX,10.10.20.48,router_iosxe,Sucursal_Central
+SW-SUC2,10.0.12.260,switch,Sucursal_Norte
